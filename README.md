@@ -1,2 +1,2 @@
-# Tarotongo
-Cards hide your win and keys of play.
+# TarotAI
+Get the taste of AI Magic!
